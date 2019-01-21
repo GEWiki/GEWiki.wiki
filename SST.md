@@ -1,4 +1,4 @@
-# GE Wiki
+# Wiki
 ### RECURSOS:
 * [Catálogos](https://github.com/GEWiki/GEWiki/wiki/Catálogos)
 * [Matrices](https://github.com/GEWiki/GEWiki/wiki/Matrices)
